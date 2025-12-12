@@ -1,0 +1,41 @@
+<!-- DOM Document obj model-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: peachpuff;
+        }
+        .button{
+            background-color: aquamarine;
+            color: black;
+            border: 2px solid black;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Hello world</h1>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Exercitationem sint, nemo illo sequi illum doloribus odio ipsum magni corporis facere, nulla, reiciendis consequuntur. Amet culpa voluptatibus deleniti eos? Saepe, dolores!</p>
+    <button class="button">Hello </button>
+    <script>
+        let a = document.querySelector("h1")//selecting and element
+
+       
+        let b = document.querySelector("p");
+
+        b.style.color= " grey";// to change the colour of the words
+
+        let c = document.querySelector("button")// event listener
+        c.addEventListener("click",function(){
+            c.style.color= "white";
+             a.innerHTML ="warning⚠️" //html changing
+
+        })
+
+    </script>
+</body>
+</html>
